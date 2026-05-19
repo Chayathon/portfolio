@@ -8,7 +8,7 @@ export default defineAppConfig({
             alt: "My profile picture",
         },
         email: CONTACT_LINKS.email,
-        available: true,
+        available: false,
     },
     ui: {
         colors: {

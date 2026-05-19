@@ -1,3 +1,4 @@
+import { contacts } from "./contacts";
 export type LocalizedWorkExperience = {
     company: string;
     position: string;
@@ -89,7 +90,7 @@ export const workExperience: WorkExperience[] = [
                 "Develop web and mobile applications, collaborate with cross-functional teams to deliver new features, ensure system quality through thorough testing and code reviews, and continuously deploy and improve the performance and security of applications.",
             location: "Samut Prakan, Thailand",
             startDate: "June 2025",
-            endDate: "Present",
+            endDate: "May 2026",
         },
         th: {
             company: "บริษัท แมส คอร์ปอเรชั่น จำกัด",
@@ -98,6 +99,28 @@ export const workExperience: WorkExperience[] = [
                 "พัฒนาเว็บแอปพลิเคชันและแอปพลิเคชันมือถือ ร่วมกับทีมอื่นๆ เพื่อส่งมอบฟีเจอร์ใหม่ๆ ใส่ใจคุณภาพของระบบผ่านการทดสอบและการตรวจสอบอย่างละเอียด รวมถึงการ Deploy และปรับปรุงประสิทธิภาพและความปลอดภัยของแอปพลิเคชันอย่างต่อเนื่อง",
             location: "สมุทรปราการ, ประเทศไทย",
             startDate: "มิถุนายน 2568",
+            endDate: "พฤษภาคม 2569",
+        },
+        type: "full-time",
+        icon: "i-lucide-code",
+    },
+    {
+        en: {
+            company: "Wan Dev Solution Co., Ltd.",
+            position: "Frontend Developer",
+            description:
+                "Design and implement user interfaces for web applications, collaborate with designers and backend developers to create seamless user experiences, optimize application performance, and ensure cross-browser compatibility.",
+            location: "Bangkok, Thailand",
+            startDate: "June 2026",
+            endDate: "Present",
+        },
+        th: {
+            company: "บริษัท วาฬ เดฟ โซลูชั่น จำกัด",
+            position: "Frontend Developer",
+            description:
+                "ออกแบบและพัฒนาอินเทอร์เฟซผู้ใช้สำหรับเว็บแอปพลิเคชัน ร่วมมือกับนักออกแบบและนักพัฒนาฝั่งเซิร์ฟเวอร์เพื่อสร้างประสบการณ์ผู้ใช้ที่ราบรื่น ปรับปรุงประสิทธิภาพของแอปพลิเคชัน และรับประกันความเข้ากันได้กับทุกเบราว์เซอร์",
+            location: "กรุงเทพมหานคร, ประเทศไทย",
+            startDate: "มิถุนายน 2569",
             endDate: "ปัจจุบัน",
         },
         type: "full-time",
